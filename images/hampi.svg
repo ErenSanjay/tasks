@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hampiSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a2810"/>
+      <stop offset="50%" stop-color="#bf5700"/>
+      <stop offset="100%" stop-color="#f7c06d"/>
+    </linearGradient>
+    <linearGradient id="stoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#695643"/>
+      <stop offset="50%" stop-color="#8c7358"/>
+      <stop offset="100%" stop-color="#4a3b2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#hampiSky)"/>
+
+  <!-- Distant boulder hills -->
+  <path d="M 0 280 Q 70 200 160 270 T 340 260 T 500 240 Q 560 210 600 270 L 600 400 L 0 400 Z" fill="#5c381e" opacity="0.5"/>
+  <rect y="310" width="600" height="90" fill="#301b0d"/>
+
+  <!-- Stone Chariot Base Platform -->
+  <polygon points="170,300 430,300 410,270 190,270" fill="url(#stoneGrad)"/>
+  <rect x="200" y="250" width="200" height="20" fill="#9e8569"/>
+
+  <!-- Chariot Body -->
+  <rect x="220" y="190" width="160" height="60" fill="url(#stoneGrad)"/>
+  <!-- Pillars on Chariot -->
+  <g fill="#d1b894">
+    <rect x="230" y="195" width="12" height="50" rx="2"/>
+    <rect x="260" y="195" width="12" height="50" rx="2"/>
+    <rect x="328" y="195" width="12" height="50" rx="2"/>
+    <rect x="358" y="195" width="12" height="50" rx="2"/>
+  </g>
+  
+  <!-- Gopura / Tower Dome -->
+  <polygon points="210,190 390,190 350,130 250,130" fill="url(#stoneGrad)"/>
+  <polygon points="240,130 360,130 330,85 270,85" fill="#5e4934"/>
+  <path d="M 280 85 Q 300 65 320 85 Z" fill="#e5c158"/>
+  <rect x="298" y="55" width="4" height="15" fill="#ffd700"/>
+
+  <!-- Stone Wheels -->
+  <g fill="#423325" stroke="#ba9d7b" stroke-width="6">
+    <!-- Left Wheel -->
+    <circle cx="215" cy="295" r="38"/>
+    <!-- Right Wheel -->
+    <circle cx="385" cy="295" r="38"/>
+  </g>
+  <circle cx="215" cy="295" r="14" fill="#d1b894"/>
+  <circle cx="385" cy="295" r="14" fill="#d1b894"/>
+
+  <!-- Spoke markings -->
+  <g stroke="#2a1f16" stroke-width="3">
+    <line x1="215" y1="262" x2="215" y2="328"/>
+    <line x1="182" y1="295" x2="248" y2="295"/>
+    <line x1="385" y1="262" x2="385" y2="328"/>
+    <line x1="352" y1="295" x2="418" y2="295"/>
+  </g>
+
+  <!-- Text Overlay -->
+  <rect x="0" y="325" width="600" height="75" fill="#000000" opacity="0.7"/>
+  <text x="300" y="355" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#ffdd59" text-anchor="middle">ಹಂಪಿ ಕಲ್ಲಿನ ರಥ</text>
+  <text x="300" y="380" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" fill="#ffffff" letter-spacing="2" text-anchor="middle">HAMPI STONE CHARIOT</text>
+</svg>

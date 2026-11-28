@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ - ಸವಾಲುಗಳ ಕಾರ್ಡ್ | Kannada Rajyotsava Challenge Cards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Festive Karnataka Flag Top Accent Bar -->
+  <div class="flag-stripe"></div>
+
+  <!-- Background Decorative Ambient Elements -->
+  <div class="ambient-glow glow-yellow"></div>
+  <div class="ambient-glow glow-red"></div>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="page-wrapper">
+    <!-- Header Section -->
+    <header class="header">
+      <div class="header-badge">
+        <span class="badge-icon">🚩</span>
+        <span>ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ • ಸಿರಿಗನ್ನಡಂ ಬಾಳ್ಗೆ</span>
+        <span class="badge-icon">🚩</span>
+      </div>
+
+      <h1 class="main-title">
+        <span class="kannada-text">ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಸಂಭ್ರಮ</span>
+        <span class="english-text">Kannada Rajyotsava Challenge Cards</span>
+      </h1>
+
+      <p class="subtitle">
+        ಕರ್ನಾಟಕದ ಪ್ರಸಿದ್ಧ ತಾಣಗಳ ಹಿಂದಿರುವ ಸವಾಲುಗಳನ್ನು ಹೊರತೆಗೆಯಿರಿ!
+      </p>
+
+      <p class="instruction">
+        <span class="instruction-icon">✨</span>
+        ಯಾವುದಾದರೂ ಒಂದು ಕಾರ್ಡ್ ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ತೆರೆದುಕೊಳ್ಳುವ ರೋಮಾಂಚಕ ಸವಾಲನ್ನು ಪ್ರದರ್ಶಿಸಿ!
+        <span class="instruction-icon">✨</span>
+      </p>
+
+      <div class="header-controls">
+        <button id="shuffleBtn" class="control-btn shuffle-btn" title="ಕಾರ್ಡ್‌ಗಳ ಸ್ಥಳ ಮತ್ತು ಸವಾಲುಗಳನ್ನು ಅದಲು-ಬದಲು ಮಾಡಿ">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 3 21 3 21 8"></polyline>
+            <line x1="4" y1="20" x2="21" y2="3"></line>
+            <polyline points="21 16 21 21 16 21"></polyline>
+            <line x1="15" y1="15" x2="21" y2="21"></line>
+            <line x1="4" y1="4" x2="9" y2="9"></line>
+          </svg>
+          ಕಾರ್ಡ್‌ಗಳ ಅದಲು-ಬದಲು (Shuffle Cards)
+        </button>
+
+        <button id="resetAllBtn" class="control-btn reset-btn" title="ಎಲ್ಲಾ ಕಾರ್ಡ್‌ಗಳನ್ನು ಮುಚ್ಚಿ ಮೊದಲಿನಂತೆ ಮಾಡಿ">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+          </svg>
+          ಎಲ್ಲಾ ಮುಚ್ಚಿ (Reset Cards)
+        </button>
+      </div>
+    </header>
+
+    <!-- 6 Challenge Cards Grid (Dynamically Populated & Shuffled) -->
+    <main class="cards-grid" id="cardsGrid">
+      
+      <!-- Card 1: Mysore Palace (.jpeg) -->
+      <div class="card-item" data-card-id="1">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="place-badge">
+              <span class="badge-num">1</span>
+              <span>ಮೈಸೂರು ಅರಮನೆ</span>
+            </div>
+            <div class="image-container">
+              <img src="images/mysore-palace.jpeg" alt="Mysore Palace" onerror="this.onerror=null; this.src='images/mysore-palace.svg';">
+              <div class="image-gradient-overlay"></div>
+            </div>
+            <div class="front-content">
+              <h3 class="place-name-kn">ಮೈಸೂರು ಅರಮನೆ</h3>
+              <p class="place-name-en">Mysore Palace</p>
+              <div class="tap-hint">
+                <span class="hint-pulse"></span>
+                <span>ಕ್ಲಿಕ್ ಮಾಡಿ ಸವಾಲು ನೋಡಿ</span>
+                <span class="hint-arrow">➔</span>
+              </div>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+          <div class="card-face card-back">
+            <div class="back-ornament-border"></div>
+            <div class="back-header">
+              <span class="challenge-pill">ಸವಾಲು ೧ • CHALLENGE 1</span>
+              <span class="place-ref">ಮೈಸೂರು ಅರಮನೆ</span>
+            </div>
+            <div class="challenge-icon-box">
+              <span class="challenge-emoji">🎭</span>
+            </div>
+            <div class="challenge-body">
+              <h2 class="challenge-title-kn">ಹೀರೋ ತರ ಆ್ಯಕ್ಟಿಂಗ್!</h2>
+              <h3 class="challenge-title-en">Act Like a Hero</h3>
+              <div class="challenge-divider"></div>
+              <p class="challenge-desc">
+                Enact any famous Kannada movie hero or popular Kannada personality, such as <strong>Vatal Nagaraj</strong>.
+              </p>
+            </div>
+            <div class="back-footer">
+              <span class="revealed-tag">✓ ಸವಾಲು ತೆರೆದಿದೆ (Revealed)</span>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Hampi Stone Chariot (.jpg) -->
+      <div class="card-item" data-card-id="2">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="place-badge">
+              <span class="badge-num">2</span>
+              <span>ಹಂಪಿ ಕಲ್ಲಿನ ರಥ</span>
+            </div>
+            <div class="image-container">
+              <img src="images/hampi.jpg" alt="Hampi Stone Chariot" onerror="this.onerror=null; this.src='images/hampi.svg';">
+              <div class="image-gradient-overlay"></div>
+            </div>
+            <div class="front-content">
+              <h3 class="place-name-kn">ಹಂಪಿ ಕಲ್ಲಿನ ರಥ</h3>
+              <p class="place-name-en">Hampi Stone Chariot</p>
+              <div class="tap-hint">
+                <span class="hint-pulse"></span>
+                <span>ಕ್ಲಿಕ್ ಮಾಡಿ ಸವಾಲು ನೋಡಿ</span>
+                <span class="hint-arrow">➔</span>
+              </div>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+          <div class="card-face card-back">
+            <div class="back-ornament-border"></div>
+            <div class="back-header">
+              <span class="challenge-pill">ಸವಾಲು ೨ • CHALLENGE 2</span>
+              <span class="place-ref">ಹಂಪಿ</span>
+            </div>
+            <div class="challenge-icon-box">
+              <span class="challenge-emoji">🎙️</span>
+            </div>
+            <div class="challenge-body">
+              <h2 class="challenge-title-kn">ಡೈಲಾಗ್ ಧಮಾಕಾ!</h2>
+              <h3 class="challenge-title-en">Dialogue Challenge</h3>
+              <div class="challenge-divider"></div>
+              <p class="challenge-desc">
+                Deliver a famous Kannada movie dialogue or a popular Kannada meme dialogue.
+              </p>
+            </div>
+            <div class="back-footer">
+              <span class="revealed-tag">✓ ಸವಾಲು ತೆರೆದಿದೆ (Revealed)</span>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Jog Falls (.jpeg) -->
+      <div class="card-item" data-card-id="3">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="place-badge">
+              <span class="badge-num">3</span>
+              <span>ಜೋಗ ಜಲಪಾತ</span>
+            </div>
+            <div class="image-container">
+              <img src="images/jog-falls.jpeg" alt="Jog Falls" onerror="this.onerror=null; this.src='images/jog-falls.svg';">
+              <div class="image-gradient-overlay"></div>
+            </div>
+            <div class="front-content">
+              <h3 class="place-name-kn">ಜೋಗ ಜಲಪಾತ</h3>
+              <p class="place-name-en">Jog Falls - Shivamogga</p>
+              <div class="tap-hint">
+                <span class="hint-pulse"></span>
+                <span>ಕ್ಲಿಕ್ ಮಾಡಿ ಸವಾಲು ನೋಡಿ</span>
+                <span class="hint-arrow">➔</span>
+              </div>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+          <div class="card-face card-back">
+            <div class="back-ornament-border"></div>
+            <div class="back-header">
+              <span class="challenge-pill">ಸವಾಲು ೩ • CHALLENGE 3</span>
+              <span class="place-ref">ಜೋಗ ಜಲಪಾತ</span>
+            </div>
+            <div class="challenge-icon-box">
+              <span class="challenge-emoji">🎵</span>
+            </div>
+            <div class="challenge-body">
+              <h2 class="challenge-title-kn">ಸುಮಧುರ ಗಾನ!</h2>
+              <h3 class="challenge-title-en">Singing Challenge</h3>
+              <div class="challenge-divider"></div>
+              <p class="challenge-desc">
+                Sing your favourite Kannada movie song.
+              </p>
+            </div>
+            <div class="back-footer">
+              <span class="revealed-tag">✓ ಸವಾಲು ತೆರೆದಿದೆ (Revealed)</span>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Gol Gumbaz (.jpg) -->
+      <div class="card-item" data-card-id="4">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="place-badge">
+              <span class="badge-num">4</span>
+              <span>ಗೋಲ್ ಗುಂಬಜ್</span>
+            </div>
+            <div class="image-container">
+              <img src="images/gol-gumbaz.jpg" alt="Gol Gumbaz" onerror="this.onerror=null; this.src='images/gol-gumbaz.svg';">
+              <div class="image-gradient-overlay"></div>
+            </div>
+            <div class="front-content">
+              <h3 class="place-name-kn">ಗೋಲ್ ಗುಂಬಜ್</h3>
+              <p class="place-name-en">Gol Gumbaz - Vijayapura</p>
+              <div class="tap-hint">
+                <span class="hint-pulse"></span>
+                <span>ಕ್ಲಿಕ್ ಮಾಡಿ ಸವಾಲು ನೋಡಿ</span>
+                <span class="hint-arrow">➔</span>
+              </div>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+          <div class="card-face card-back">
+            <div class="back-ornament-border"></div>
+            <div class="back-header">
+              <span class="challenge-pill">ಸವಾಲು ೪ • CHALLENGE 4</span>
+              <span class="place-ref">ಗೋಲ್ ಗುಂಬಜ್</span>
+            </div>
+            <div class="challenge-icon-box">
+              <span class="challenge-emoji">🎬</span>
+            </div>
+            <div class="challenge-body">
+              <h2 class="challenge-title-kn">ಸಿನಿಮಾ ಹೆಸರು ಊಹಿಸಿ!</h2>
+              <h3 class="challenge-title-en">Movie Guessing Challenge</h3>
+              <div class="challenge-divider"></div>
+              <p class="challenge-desc">
+                Identify a Kannada movie based on its English-translated title. <em>(The host will tell you the translated title!)</em>
+              </p>
+            </div>
+            <div class="back-footer">
+              <span class="revealed-tag">✓ ಸವಾಲು ತೆರೆದಿದೆ (Revealed)</span>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Belur Chennakeshava Temple (.jpg) -->
+      <div class="card-item" data-card-id="5">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="place-badge">
+              <span class="badge-num">5</span>
+              <span>ಬೇಲೂರು ದೇವಾಲಯ</span>
+            </div>
+            <div class="image-container">
+              <img src="images/belur.jpg" alt="Belur Chennakeshava Temple" onerror="this.onerror=null; this.src='images/belur.svg';">
+              <div class="image-gradient-overlay"></div>
+            </div>
+            <div class="front-content">
+              <h3 class="place-name-kn">ಬೇಲೂರು ಚೆನ್ನಕೇಶವ</h3>
+              <p class="place-name-en">Belur Chennakeshava Temple</p>
+              <div class="tap-hint">
+                <span class="hint-pulse"></span>
+                <span>ಕ್ಲಿಕ್ ಮಾಡಿ ಸವಾಲು ನೋಡಿ</span>
+                <span class="hint-arrow">➔</span>
+              </div>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+          <div class="card-face card-back">
+            <div class="back-ornament-border"></div>
+            <div class="back-header">
+              <span class="challenge-pill">ಸವಾಲು ೫ • CHALLENGE 5</span>
+              <span class="place-ref">ಬೇಲೂರು</span>
+            </div>
+            <div class="challenge-icon-box">
+              <span class="challenge-emoji">🕺</span>
+            </div>
+            <div class="challenge-body">
+              <h2 class="challenge-title-kn">ಸಿಗ್ನೇಚರ್ ಸ್ಟೈಲ್!</h2>
+              <h3 class="challenge-title-en">Signature Gesture</h3>
+              <div class="challenge-divider"></div>
+              <p class="challenge-desc">
+                Recreate a famous gesture or signature action from a Kannada movie, actor, or actress.
+              </p>
+            </div>
+            <div class="back-footer">
+              <span class="revealed-tag">✓ ಸವಾಲು ತೆರೆದಿದೆ (Revealed)</span>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Halebidu Hoysaleshwara Temple (.jpg) -->
+      <div class="card-item" data-card-id="6">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="place-badge">
+              <span class="badge-num">6</span>
+              <span>ಹಳೇಬೀಡು ದೇವಾಲಯ</span>
+            </div>
+            <div class="image-container">
+              <img src="images/halebidu.jpg" alt="Halebidu Hoysaleshwara Temple" onerror="this.onerror=null; this.src='images/halebidu.svg';">
+              <div class="image-gradient-overlay"></div>
+            </div>
+            <div class="front-content">
+              <h3 class="place-name-kn">ಹಳೇಬೀಡು ಹೊಯ್ಸಳೇಶ್ವರ</h3>
+              <p class="place-name-en">Halebidu Temple</p>
+              <div class="tap-hint">
+                <span class="hint-pulse"></span>
+                <span>ಕ್ಲಿಕ್ ಮಾಡಿ ಸವಾಲು ನೋಡಿ</span>
+                <span class="hint-arrow">➔</span>
+              </div>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+          <div class="card-face card-back">
+            <div class="back-ornament-border"></div>
+            <div class="back-header">
+              <span class="challenge-pill">ಸವಾಲು ೬ • CHALLENGE 6</span>
+              <span class="place-ref">ಹಳೇಬೀಡು</span>
+            </div>
+            <div class="challenge-icon-box">
+              <span class="challenge-emoji">🌟</span>
+            </div>
+            <div class="challenge-body">
+              <h2 class="challenge-title-kn">ನಿಮ್ಮ ಪ್ರತಿಭೆ ಪ್ರದರ್ಶಿಸಿ!</h2>
+              <h3 class="challenge-title-en">Show Your Talent</h3>
+              <div class="challenge-divider"></div>
+              <p class="challenge-desc">
+                Showcase any unique skill or talent you have.
+              </p>
+            </div>
+            <div class="back-footer">
+              <span class="revealed-tag">✓ ಸವಾಲು ತೆರೆದಿದೆ (Revealed)</span>
+            </div>
+            <div class="card-ornament top-left"></div>
+            <div class="card-ornament top-right"></div>
+            <div class="card-ornament bottom-left"></div>
+            <div class="card-ornament bottom-right"></div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Shuffle Notification Toast -->
+    <div id="shuffleToast" class="shuffle-toast">
+      ✨ ಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ಸವಾಲುಗಳು ಅದಲು-ಬದಲಾಗಿವೆ! (Shuffled!)
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-flag-symbol">💛 ❤️</div>
+      <p class="footer-kannada">ಕನ್ನಡ ನಮ್ಮಮ್ಮ, ಅವಳಿಗೆ ನಾವು ಮುದ್ದಿನ ಕಂದಮ್ಮ!</p>
+      <p class="footer-sub">ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು • Karnataka Rajyotsava Celebration</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

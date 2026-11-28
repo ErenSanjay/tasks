@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="jogSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#134e5e"/>
+      <stop offset="100%" stop-color="#71b280"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#e0f7fa"/>
+      <stop offset="100%" stop-color="#b2ebf2"/>
+    </linearGradient>
+    <filter id="mistGlow">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#jogSky)"/>
+
+  <!-- Mountain Cliffs -->
+  <polygon points="0,70 180,90 140,400 0,400" fill="#2d3b2d"/>
+  <polygon points="140,80 280,100 240,400 120,400" fill="#1c281c"/>
+  <polygon points="340,95 460,85 430,400 310,400" fill="#223322"/>
+  <polygon points="440,75 600,60 600,400 410,400" fill="#182618"/>
+
+  <!-- Lush Green Foliage on Cliffs -->
+  <path d="M 0 60 Q 40 40 80 65 T 160 85 L 140 120 L 0 110 Z" fill="#2e7d32"/>
+  <path d="M 450 70 Q 520 45 600 60 L 600 130 L 460 120 Z" fill="#2e7d32"/>
+
+  <!-- 4 Water Streams (Raja, Roarer, Rocket, Rani) -->
+  <!-- Stream 1: Raja (Direct unbroken plunge) -->
+  <path d="M 180 85 C 185 160, 185 240, 190 330 L 205 330 C 200 240, 200 160, 195 85 Z" fill="url(#waterGrad)" opacity="0.95"/>
+
+  <!-- Stream 2: Roarer (Gushing rocks) -->
+  <path d="M 235 95 C 245 150, 230 220, 250 330 L 262 330 C 242 220, 255 150, 245 95 Z" fill="url(#waterGrad)" opacity="0.9"/>
+
+  <!-- Stream 3: Rocket (High speed jets) -->
+  <path d="M 315 95 C 310 160, 325 250, 320 330 L 330 330 C 335 250, 320 160, 325 95 Z" fill="url(#waterGrad)" opacity="0.85"/>
+
+  <!-- Stream 4: Rani (Gentle flowing sheet) -->
+  <path d="M 380 90 C 395 160, 370 240, 400 330 L 415 330 C 385 240, 410 160, 395 90 Z" fill="url(#waterGrad)" opacity="0.88"/>
+
+  <!-- Bottom Mist Basin -->
+  <ellipse cx="290" cy="330" rx="220" ry="40" fill="#ffffff" opacity="0.65" filter="url(#mistGlow)"/>
+  <rect y="325" width="600" height="75" fill="#102517" opacity="0.7"/>
+
+  <!-- Text Overlay -->
+  <rect x="0" y="325" width="600" height="75" fill="#000000" opacity="0.75"/>
+  <text x="300" y="355" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#ffdd59" text-anchor="middle">ಜೋಗ ಜಲಪಾತ - ಶರಾವತಿ</text>
+  <text x="300" y="380" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" fill="#ffffff" letter-spacing="2" text-anchor="middle">JOG FALLS - SHIVAMOGGA</text>
+</svg>

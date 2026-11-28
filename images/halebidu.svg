@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="halebiduSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3e50"/>
+      <stop offset="60%" stop-color="#4ca1af"/>
+      <stop offset="100%" stop-color="#c4e0e5"/>
+    </linearGradient>
+    <linearGradient id="templeDarkStone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d3d3d"/>
+      <stop offset="50%" stop-color="#555555"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#halebiduSky)"/>
+  <rect y="310" width="600" height="90" fill="#1b2126"/>
+
+  <!-- Twin Temple (Dvikuta) Silhouette -->
+  <!-- Star-shaped Jagati Platform -->
+  <polygon points="60,310 540,310 520,270 80,270" fill="#2d373d"/>
+  <polygon points="80,270 520,270 500,245 100,245" fill="#3f4d55"/>
+
+  <!-- Left Shrine Mandapa -->
+  <rect x="120" y="170" width="160" height="75" fill="url(#templeDarkStone)"/>
+  <!-- Right Shrine Mandapa -->
+  <rect x="320" y="170" width="160" height="75" fill="url(#templeDarkStone)"/>
+
+  <!-- Connecting Corridor -->
+  <rect x="270" y="200" width="60" height="45" fill="#242c31"/>
+
+  <!-- Left Shrine Roof & Tower base -->
+  <polygon points="110,170 290,170 260,120 140,120" fill="#4d5c64"/>
+  <polygon points="135,120 265,120 235,80 165,80" fill="#5c6e77"/>
+  <path d="M 190 80 Q 200 65 210 80 Z" fill="#ffd700"/>
+
+  <!-- Right Shrine Roof & Tower base -->
+  <polygon points="310,170 490,170 460,120 340,120" fill="#4d5c64"/>
+  <polygon points="335,120 465,120 435,80 365,80" fill="#5c6e77"/>
+  <path d="M 390 80 Q 400 65 410 80 Z" fill="#ffd700"/>
+
+  <!-- Carved Frieze Rows & Nandi Pavilion representation -->
+  <g fill="#93a5af">
+    <!-- Intricate sculptured wall niches -->
+    <rect x="135" y="185" width="15" height="50" rx="2"/>
+    <rect x="165" y="185" width="15" height="50" rx="2"/>
+    <rect x="195" y="185" width="15" height="50" rx="2"/>
+    <rect x="225" y="185" width="15" height="50" rx="2"/>
+    <rect x="255" y="185" width="15" height="50" rx="2"/>
+
+    <rect x="335" y="185" width="15" height="50" rx="2"/>
+    <rect x="365" y="185" width="15" height="50" rx="2"/>
+    <rect x="395" y="185" width="15" height="50" rx="2"/>
+    <rect x="425" y="185" width="15" height="50" rx="2"/>
+    <rect x="455" y="185" width="15" height="50" rx="2"/>
+  </g>
+
+  <!-- Golden trim accents -->
+  <line x1="80" y1="265" x2="520" y2="265" stroke="#e0c068" stroke-width="2"/>
+  <line x1="100" y1="245" x2="500" y2="245" stroke="#e0c068" stroke-width="2"/>
+
+  <!-- Text Overlay -->
+  <rect x="0" y="325" width="600" height="75" fill="#000000" opacity="0.75"/>
+  <text x="300" y="355" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#ffdd59" text-anchor="middle">ಹಳೇಬೀಡು ಹೊಯ್ಸಳೇಶ್ವರ ದೇವಾಲಯ</text>
+  <text x="300" y="380" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" fill="#ffffff" letter-spacing="2" text-anchor="middle">HALEBIDU HOYSALESHWARA TEMPLE</text>
+</svg>

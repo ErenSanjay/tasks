@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2a6c"/>
+      <stop offset="60%" stop-color="#b21f1f"/>
+      <stop offset="100%" stop-color="#fdbb2d"/>
+    </linearGradient>
+    <linearGradient id="palaceGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd700"/>
+      <stop offset="50%" stop-color="#fff8dc"/>
+      <stop offset="100%" stop-color="#daa520"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="400" fill="url(#skyGrad)"/>
+  
+  <!-- Ground -->
+  <rect y="310" width="600" height="90" fill="#1b120c"/>
+  <rect y="305" width="600" height="8" fill="#d4af37" opacity="0.6"/>
+
+  <!-- Palace Silhouette & Lights -->
+  <!-- Central Dome -->
+  <path d="M 270 170 Q 300 120 330 170 Z" fill="url(#palaceGold)" filter="url(#glow)"/>
+  <rect x="296" y="110" width="8" height="20" fill="#ffd700"/>
+  <circle cx="300" cy="108" r="5" fill="#fff" filter="url(#glow)"/>
+  <rect x="280" y="170" width="40" height="30" fill="#2d1e12"/>
+  
+  <!-- Side Domes -->
+  <path d="M 210 190 Q 230 150 250 190 Z" fill="url(#palaceGold)" opacity="0.9"/>
+  <path d="M 350 190 Q 370 150 390 190 Z" fill="url(#palaceGold)" opacity="0.9"/>
+  
+  <path d="M 130 200 Q 150 165 170 200 Z" fill="url(#palaceGold)" opacity="0.85"/>
+  <path d="M 430 200 Q 450 165 470 200 Z" fill="url(#palaceGold)" opacity="0.85"/>
+
+  <!-- Main Building Structure -->
+  <rect x="110" y="200" width="380" height="110" fill="#2b1a10"/>
+  
+  <!-- Arches and Illumination lights -->
+  <g fill="#ffea79" filter="url(#glow)">
+    <!-- Central Arches -->
+    <path d="M 275 305 V 250 A 25 25 0 0 1 325 250 V 305 Z" opacity="0.8"/>
+    <path d="M 230 305 V 260 A 20 20 0 0 1 270 260 V 305 Z" opacity="0.7"/>
+    <path d="M 330 305 V 260 A 20 20 0 0 1 370 260 V 305 Z" opacity="0.7"/>
+    <path d="M 185 305 V 265 A 18 18 0 0 1 225 265 V 305 Z" opacity="0.6"/>
+    <path d="M 375 305 V 265 A 18 18 0 0 1 415 265 V 305 Z" opacity="0.6"/>
+    <path d="M 140 305 V 270 A 15 15 0 0 1 180 270 V 305 Z" opacity="0.5"/>
+    <path d="M 420 305 V 270 A 15 15 0 0 1 460 270 V 305 Z" opacity="0.5"/>
+  </g>
+
+  <!-- Palace String Lights Simulation -->
+  <g stroke="#ffffff" stroke-width="2" opacity="0.8" stroke-dasharray="2 6">
+    <line x1="110" y1="200" x2="490" y2="200" />
+    <line x1="110" y1="240" x2="490" y2="240" />
+    <line x1="110" y1="305" x2="490" y2="305" />
+  </g>
+
+  <!-- Text Overlay -->
+  <rect x="0" y="325" width="600" height="75" fill="#000000" opacity="0.7"/>
+  <text x="300" y="355" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#ffdd59" text-anchor="middle">ಮೈಸೂರು ಅರಮನೆ</text>
+  <text x="300" y="380" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" fill="#ffffff" letter-spacing="2" text-anchor="middle">MYSORE PALACE</text>
+</svg>
